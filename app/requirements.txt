@@ -1,0 +1,6 @@
+numpy
+pyserial
+PySide6
+pyqtgraph
+scipy
+matplotlib
