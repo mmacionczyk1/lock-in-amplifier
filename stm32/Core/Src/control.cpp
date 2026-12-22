@@ -48,7 +48,7 @@ static void cmd_set_freq_gen(std::span<const uint8_t> payload)
 	}
 	uint32_t freq_mhz;
 	std::memcpy(&freq_mhz, payload.data(), sizeof(freq_mhz));
-	if (freq_mhz < 500000 || freq_mhz > 10000000000)
+	if (freq_mhz < 500000 || freq_mhz > 100000000)
 	{
 		return;
 	}
